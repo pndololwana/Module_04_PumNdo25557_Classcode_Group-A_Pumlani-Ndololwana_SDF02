@@ -1,6 +1,6 @@
-# [SDF01] Challenge: My First Repo 🚀
+# [SDF01] Challenge: My first Repo 🚀
 
-# 👋 Hi, I'm [Pumlani]
+# 👋 Hi, I'm Pumlani
 
 Welcome to my first GitHub repository! This repo is a starting point on my journey as a beginner software developer. I’m currently diving into Git and GitHub to get comfortable with version control, and soon, I’ll be exploring HTML, CSS, and JavaScript.
 
@@ -52,7 +52,7 @@ Here are some of my milestone projects (to be updated as I progress!):
 🔹 **Description:** My first project using GitHub to manage files.  
 🔹 **Status:** ✅ Completed
 
-### **2️⃣ Personal Portfolio** _(Coming Soon!)_
+### **2️⃣ Personal Portfolio** (Coming Soon!)
 
 🔹 **Description:** A simple portfolio to showcase my projects.  
 🔹 **Technologies:** HTML, CSS
@@ -84,4 +84,4 @@ Here are some of my milestone projects (to be updated as I progress!):
 
 ## 🏆 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?pndololwana&show_icons=true&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
